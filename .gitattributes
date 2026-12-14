@@ -1,0 +1,3 @@
+# Exclude generated Flutter desktop platform scaffolding
+linux/** linguist-generated=true
+windows/** linguist-generated=true
